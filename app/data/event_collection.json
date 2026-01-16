@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Jazz Festival 2025",
+    "description": "A smooth jazz evening with top artists from around the world.",
+    "category": "Music",
+    "location": "Paris",
+    "date": "2025-06-15"
+  },
+  {
+    "id": 2,
+    "title": "Tech Innovators Summit",
+    "description": "Discover the latest in AI, Blockchain, and IoT.",
+    "category": "Technology",
+    "location": "San Francisco",
+    "date": "2025-09-10"
+  },
+  {
+    "id": 3,
+    "title": "Modern Art Exhibition",
+    "description": "A showcase of contemporary art pieces by emerging artists.",
+    "category": "Art",
+    "location": "New York",
+    "date": "2025-05-20"
+  },
+  {
+    "id": 4,
+    "title": "Culinary Masterclass",
+    "description": "Learn to cook authentic Italian dishes with a Michelin star chef.",
+    "category": "Food",
+    "location": "Rome",
+    "date": "2025-07-01"
+  },
+  {
+    "id": 5,
+    "title": "Marathon de Paris",
+    "description": "Annual marathon through the streets of Paris.",
+    "category": "Sports",
+    "location": "Paris",
+    "date": "2025-04-05"
+  },
+  {
+    "id": 6,
+    "title": "Startup Pitch Night",
+    "description": "Watch early stage startups pitch their ideas to investors.",
+    "category": "Business",
+    "location": "London",
+    "date": "2025-08-12"
+  },
+  {
+    "id": 7,
+    "title": "Rock Concert Open Air",
+    "description": "Electrifying rock performances under the stars.",
+    "category": "Music",
+    "location": "Berlin",
+    "date": "2025-07-20"
+  },
+  {
+    "id": 8,
+    "title": "AI in Healthcare Symposium",
+    "description": "Exploring the impact of artificial intelligence on modern medicine.",
+    "category": "Technology",
+    "location": "Boston",
+    "date": "2025-10-05"
+  },
+  {
+    "id": 9,
+    "title": "Yoga Retreat",
+    "description": "A weekend of relaxation and mindfulness in nature.",
+    "category": "Health",
+    "location": "Bali",
+    "date": "2025-11-15"
+  },
+  {
+    "id": 10,
+    "title": "Gaming Convention",
+    "description": "The biggest gaming event of the year with new releases and tournaments.",
+    "category": "Gaming",
+    "location": "Tokyo",
+    "date": "2025-12-01"
+  }
+]
