@@ -1,26 +1,18 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
-*.class
-*.so
-.Python
+*$py.class
 venv/
 env/
-ENV/
 
-# Environment variables
+# Environment
 .env
 .env.local
 
 # IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # OS
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
